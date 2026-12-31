@@ -3,7 +3,7 @@ Machina Quaerens (Lat.) — seeking machine.
 
 In order to launch it from the command line or as a Python subprocess:
 ```bash
-echo "Theodotos-Alexandreus: What is going on, machina?" \
+echo "Theodotos-Alexandreus: Find an explanation of this, Machina-Quaerens." \
   | uvx machina-quaerens \
     --provider-api-key=sk-proj-... \
     --github-token=ghp_... 
